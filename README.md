@@ -106,6 +106,14 @@ stemreaper --youtube "https://www.youtube.com/watch?v=ID" --saida ~/Projetos --c
 
 ## Testes
 
+Os testes rodam num Dev Container, sem instalar pacote no Python do Bazzite. O Demucs não entra nessa imagem: a suíte não separa áudio de verdade.
+
+No Cursor: Command Palette, **Dev Containers: Reopen in Container**. Se ele procurar o Docker e não achar, a máquina usa Podman. Defina `dev.containers.dockerPath` como `podman` nas configurações do Cursor e abra de novo.
+
+Dentro do container:
+
 ```bash
-PYTHONPATH=src python -m unittest discover -s tests
+python -m unittest discover -s tests -v
 ```
+
+Na primeira abertura o container instala o StemReaper com `pip install -e .`, só dentro da imagem.
