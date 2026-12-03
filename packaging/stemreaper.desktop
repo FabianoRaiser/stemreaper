@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=StemReaper
+Comment=Separar stems autorizados e montar um projeto do Reaper
+Exec=stemreaper
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true
